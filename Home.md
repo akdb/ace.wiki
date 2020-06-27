@@ -8,9 +8,9 @@ change suddenly with new releases. 2.4 was chosen because it is the oldest
 python still installed on a machine I use. Upgrading to 2.7 is encouraged.
 
 ## Resources
-* [[Language Documentation|lang/LanguageIndex]] - Articles explaining features and
+* [[Language Documentation|LanguageIndex]] - Articles explaining features and
 behavior of ACE.
-* [[Instruction Reference|lang/InstructionReference]] - A quick guide to all
+* [[Instruction Reference|InstructionReference]] - A quick guide to all
 directives and inline expansion functions in ACE.
 * [[Examples|example/Index]] - Small demonstrations of ACE, showing input and
 output.

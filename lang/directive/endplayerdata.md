@@ -1,7 +1,7 @@
 # endplayerdata
 * *ACE Directive**
 
-Closes a structure block opened by [[$#playerdata|lang/directive/playerdata]]
+Closes a structure block opened by [[$#playerdata|playerdata]]
 
 ## Valid Syntax
 * $#endplayerdata

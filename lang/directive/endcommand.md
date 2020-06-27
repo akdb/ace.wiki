@@ -1,7 +1,7 @@
 # endcommand
 * *ACE Directive**
 
-Closes a command block opened by [[$#command|lang/directive/command]]
+Closes a command block opened by [[$#command|command]]
 
 ## Valid Syntax
 * $#endcommand

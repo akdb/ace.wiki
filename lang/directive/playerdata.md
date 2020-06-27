@@ -2,14 +2,14 @@
 * *ACE Directive**
 
 Defines the per-player-data structure for the module; starts a structure
-block. End the block with [[$#endplayerdata|lang/directive/endplayerdata]]
+block. End the block with [[$#endplayerdata|endplayerdata]]
 
 Inside the block, define structure fields normally.
 
 Only one player data structure may be defined in a module, multiple playerdata
 directives just add extra members to the same struct.
 
-To access per-player-data inside of a function, use the [[$useplayerdata()|lang/inline/useplayerdata]]
+To access per-player-data inside of a function, use the [[$useplayerdata()|useplayerdata]]
 expansion function.
 
 ## Valid Syntax

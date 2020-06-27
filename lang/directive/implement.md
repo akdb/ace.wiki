@@ -2,7 +2,7 @@
 * *ACE Directive**
 
 Defines an interface implementation, and begins an implementation block.
-End the block with [[$#endimplement|lang/directive/endimplement]]
+End the block with [[$#endimplement|endimplement]]
 
 Inside the block, functions should be specified in the order as they are
 listed in the interface-type definition (see the relevant header file.)

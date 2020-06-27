@@ -25,7 +25,7 @@ gracefully fail.
 #Execute all extra load-first code.
 
 ### Last
-#Create a recursive mutex for the module if a [[$lock()|lang/inline/lock]]
+#Create a recursive mutex for the module if a [[$lock()|lock]]
 appeared in the module.
 #Register all global callbacks.
 #Register all global advisers.

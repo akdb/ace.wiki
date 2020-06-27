@@ -1,7 +1,7 @@
 # usearenadata
 * *ACE Inline Expansion**
 
-Declare a pointer to the arena data struct [[defined by ($#arenadata|lang/directive/arenadata]], and also
+Declare a pointer to the arena data struct [[defined by ($#arenadata|arenadata]], and also
 used to store arena-level interface pointers.)
 
 ## Valid Syntax

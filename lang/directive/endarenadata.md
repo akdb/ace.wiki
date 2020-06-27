@@ -1,7 +1,7 @@
 # endarenadata
 * *ACE Directive**
 
-Closes a structure block opened by [[$#arenadata|lang/directive/arenadata]]
+Closes a structure block opened by [[$#arenadata|arenadata]]
 
 ## Valid Syntax
 * $#endarenadata

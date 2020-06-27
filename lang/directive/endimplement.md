@@ -1,7 +1,7 @@
 # endimplement
 * *ACE Directive**
 
-Closes an implementation block opened by [[$#implement|lang/directive/implement]]
+Closes an implementation block opened by [[$#implement|implement]]
 
 ## Valid Syntax
 * $#endimplement

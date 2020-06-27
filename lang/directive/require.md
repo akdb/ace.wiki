@@ -6,7 +6,7 @@ implementation (dependency), and creates a pointer to the interface.
 
 If the interface is not available, the module will fail to load (or attach.)
 
-For optional interfaces, the [[$#use|lang/directive/use]] directive should be used.
+For optional interfaces, the [[$#use|use]] directive should be used.
 
 ## Valid Syntax
 * $#require scope interfaceType
@@ -21,7 +21,7 @@ with global, requests the interface registered for ALLARENAS, and stores the
 pointer as a global.
 
 for arena, requests the interface on attach registered to the arena, and
-stores the pointer in per-arena-data [[access with ($usearenadata()|lang/inline/usearenadata]])
+stores the pointer in per-arena-data [[access with ($usearenadata()|usearenadata]])
 
 ### interfaceType
 the struct name of the interface. (for example Ichat)

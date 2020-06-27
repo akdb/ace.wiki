@@ -1,7 +1,7 @@
 # endcallback
 * *ACE Directive**
 
-Closes a callback block opened by [[$#callback|lang/directive/callback]]
+Closes a callback block opened by [[$#callback|callback]]
 
 ## Valid Syntax
 * $#endcallback

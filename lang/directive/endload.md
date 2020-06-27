@@ -1,7 +1,7 @@
 # endload
 * *ACE Directive**
 
-Closes an extra-code block opened by [[$#load|lang/directive/load]]
+Closes an extra-code block opened by [[$#load|load]]
 
 ## Valid Syntax
 * $#endload
