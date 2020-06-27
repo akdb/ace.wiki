@@ -12,7 +12,7 @@ python still installed on a machine I use. Upgrading to 2.7 is encouraged.
 behavior of ACE.
 * [[Instruction Reference|InstructionReference]] - A quick guide to all
 directives and inline expansion functions in ACE.
-* [[Examples|example/Index]] - Small demonstrations of ACE, showing input and
+* [[Examples|Examples]] - Small demonstrations of ACE, showing input and
 output.
 
 ## Background
