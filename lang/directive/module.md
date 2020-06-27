@@ -1,8 +1,8 @@
 # module
 * *ACE Directive**
 
-Defines the name of the module. There must be a [$#module](lang/directive/module.md) directive on the
-first line of an ACE module, and there may only be one [$#module](lang/directive/module.md) directive in
+Defines the name of the module. There must be a [[$#module|lang/directive/module]] directive on the
+first line of an ACE module, and there may only be one [[$#module|lang/directive/module]] directive in
 the module.
 
 ## Valid Syntax

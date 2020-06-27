@@ -1,7 +1,7 @@
 # enddetach
 * *ACE Directive**
 
-Closes an extra-code block opened by [$#detach](lang/directive/detach.md)
+Closes an extra-code block opened by [[$#detach|lang/directive/detach]]
 
 ## Valid Syntax
 * $#enddetach

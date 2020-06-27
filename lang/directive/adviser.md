@@ -2,12 +2,12 @@
 * *ACE Directive**
 
 Defines an adviser and begins an adviser block.
-End the block with [$#endadviser](lang/directive/endadviser.md)
+End the block with [[$#endadviser|lang/directive/endadviser]]
 
 Inside the block, functions should be specified in the order as they are
 listed in the adviser-type definition (see the relevant header file.)
 
-For functions that are not implemented, use [$null()](lang/inline/null.md) in place of a function.
+For functions that are not implemented, use [[$null()|lang/inline/null]] in place of a function.
 
 The adviser that is created will automatically be registered and unregistered
 in the module code.

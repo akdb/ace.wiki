@@ -8,17 +8,17 @@ change suddenly with new releases. 2.4 was chosen because it is the oldest
 python still installed on a machine I use. Upgrading to 2.7 is encouraged.
 
 ## Resources
-* [Language Documentation](lang/Index.md) - Articles explaining features and
+* [[Language Documentation|lang/Index]] - Articles explaining features and
 behavior of ACE.
-* [Instruction Reference](lang/InstructionReference.md) - A quick guide to all
+* [[Instruction Reference|lang/InstructionReference]] - A quick guide to all
 directives and inline expansion functions in ACE.
-* [Examples](example/Index.md) - Small demonstrations of ACE, showing input and
+* [[Examples|example/Index]] - Small demonstrations of ACE, showing input and
 output.
-* [Release Archive](release/Index.md)
+* [[Release Archive|release/Index]]
 
 ## Background
 ACE is a tool used to create full C modules for
-[A Small Subspace Server](http://bitbucket.org/grelminar/asss/wiki/Home.md) by specifying common
+[[A Small Subspace Server|http://bitbucket.org/grelminar/asss/wiki/Home]] by specifying common
 patterns in a compact way and letting the machine figure out the gory details.
 It is written and maintained by Justin Schwartz, also known as "Arnk Kilo Dylie"
 in the world of Subspace.

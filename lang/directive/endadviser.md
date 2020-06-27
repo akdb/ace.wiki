@@ -1,7 +1,7 @@
 # endadviser
 * *ACE Directive**
 
-Closes an adviser block opened by [$#adviser](lang/directive/adviser.md)
+Closes an adviser block opened by [[$#adviser|lang/directive/adviser]]
 
 ## Valid Syntax
 * $#endadviser

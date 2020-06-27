@@ -2,7 +2,7 @@
 * *ACE Directive**
 
 Defines a command and begins a command block.
-End the block with [$#endcommand](lang/directive/endcommand.md)
+End the block with [[$#endcommand|lang/directive/endcommand]]
 
 Inside the block, define one function that is to be the registered command
 function.
