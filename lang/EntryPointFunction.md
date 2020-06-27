@@ -1,6 +1,6 @@
 # ACE Entry Point Function
 A lot of the wrapping ACE does for modules is in generating a complete
-(entry point)[http://bitbucket.org/grelminar/asss/wiki/Entry_Point.md] function.
+[entry point](http://bitbucket.org/grelminar/asss/wiki/Entry_Point.md) function.
 This page documents the order of operations generated for each phase.
 
 Gracefully failing refers to calling unload-last (or detach-last) code before
@@ -25,7 +25,7 @@ gracefully fail.
 #Execute all extra load-first code.
 
 ### Last
-#Create a recursive mutex for the module if a ($lock())[lang/inline/lock.md]
+#Create a recursive mutex for the module if a [$lock()](lang/inline/lock.md)
 appeared in the module.
 #Register all global callbacks.
 #Register all global advisers.

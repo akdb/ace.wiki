@@ -1,7 +1,7 @@
 # useplayerdata
 * *ACE Inline Expansion**
 
-Declare a pointer to the player data struct (defined by ($#playerdata)[lang/directive/playerdata.md].)
+Declare a pointer to the player data struct [defined by ($#playerdata](lang/directive/playerdata.md).)
 
 ## Valid Syntax
 * $useplayerdata(var, player)

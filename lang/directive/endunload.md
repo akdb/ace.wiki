@@ -1,7 +1,7 @@
 # endunload
 * *ACE Directive**
 
-Closes an extra-code block opened by ($#unload)[lang/directive/unload.md]
+Closes an extra-code block opened by [$#unload](lang/directive/unload.md)
 
 ## Valid Syntax
 * $#endunload

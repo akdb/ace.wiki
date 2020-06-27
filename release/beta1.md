@@ -4,7 +4,7 @@ A public test of ACE for feedback, bug squashing, and suggestions.
 
 ### Obsolete
 This release is obsolete, but is kept available for historical purposes.
-Please use the (current beta 2 release)[release/beta2.md] now, which has many bug fixes and additional features.
+Please use the [current beta 2 release](release/beta2.md) now, which has many bug fixes and additional features.
 
 ### Major functionality
 * Generate full asss modules (especially the entry point function) from a builder language that lets the user specify specific asss patterns.

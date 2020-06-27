@@ -2,7 +2,7 @@
 * *ACE Directive**
 
 Defines a callback and begins an callback block.
-End the block with ($#endcallback)[lang/directive/endcallback.md]
+End the block with [$#endcallback](lang/directive/endcallback.md)
 
 Inside the block, define one function that is to be the registered callback
 function.

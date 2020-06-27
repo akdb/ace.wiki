@@ -21,7 +21,7 @@ The ultimate goal of the release is to find any lingering issues and requests to
 * Many usability issues were resolved.
 * Documentation has been updated since the last release.
 * Other minor enhancements and bug fixes.
-* See the (previous release)[release/beta1.md] for older functionality.
+* See the [previous release](release/beta1.md) for older functionality.
 
 ### Full Issue List
 <<milestone beta2>>
